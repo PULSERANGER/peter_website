@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pulseranger.github.io/peter_website/sitemap.xml
